@@ -79,7 +79,7 @@ class Backend_Api:
             )
 
             if gpt_resp.status_code >= 400:
-                error_data =gpt_resp.json().get('error', {})
+                error_data =gpt_resp.json().get('error', {}) 
                 error_code = error_data.get('code', None)
                 error_message = error_data.get('message', "An error occurred")
                 return {
